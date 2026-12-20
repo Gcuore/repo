@@ -37,3 +37,23 @@ Depiction: https://gcuore.github.io/repo/depictions/liquidmenus.html
 SileoDepiction: https://gcuore.github.io/repo/depictions/liquidmenus.json
 Support: https://gitlab.com/Gcuore/liquid-menus
 Homepage: https://gcuore.github.io/repo/
+
+Package: com.gcuore.sidebutton
+Name: Side Button
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Filename: debs/com.gcuore.sidebutton_1.0.0_iphoneos-arm64.deb
+Size: 9024
+MD5sum: d8b2cd7668113cb0279f541b75568381
+SHA1: 20a2116c582cb613c651625bdfef041e47691ce7
+SHA256: dbce81e63dda58352ef723ea7a380e90b5fd37ffd273234f6c1eb79ba6af93b2
+Section: Tweaks
+Maintainer: gcuore
+Author: gcuore
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit
+Description: Always-visible draggable side/power button overlay for iDroid. Tap to lock/sleep, long-press for options.
+Icon: https://gcuore.github.io/repo/icons/sidebutton.png
+Depiction: https://gcuore.github.io/repo/depictions/sidebutton.html
+SileoDepiction: https://gcuore.github.io/repo/depictions/sidebutton.json
+Support: https://github.com/Gcuore/repo/issues
+Homepage: https://gcuore.github.io/repo/
