@@ -3,22 +3,22 @@ Label: gcuore Repo
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Sun, 20 Dec 2026 13:38:12 +0000
+Date: Sun, 20 Dec 2026 13:46:50 +0000
 Architectures: iphoneos-arm64
 Components: main
-Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.0.1. Side Button 1.1.0.
+Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.0.1. Side Button 1.1.1.
 MD5Sum:
- 1f97af8e3b96ccee8f6d0e7ebaab0713             2494 Packages
- 0c6d23e8a1dfc0959cd92c1d3e15c9ab             1090 Packages.bz2
- 8e80a18ced78e58be172d053a0d2eca2              998 Packages.gz
- cace7880d121240092fb46e785ac271f             1068 Packages.xz
+ cb6884c820b1a9cbb092c80759313399             2494 Packages
+ 4605b64aabc16be971f5832e0886e96d             1103 Packages.bz2
+ 15de9b22fc1ae2b4ae40a590f32f6157              997 Packages.gz
+ b29b25574c0ae9c5bfc776fea64ede88             1060 Packages.xz
 SHA1:
- 19eb78b48f4ae51271f5f3036b7777ef8c7caeb2             2494 Packages
- dcf090e159cd0dc094cb415292d77611cc9780bd             1090 Packages.bz2
- 11801897c0e63e76df2ffe311cc5011c7d84d614              998 Packages.gz
- cce1e6d0b66bf03e4658b825e23fd351635e84e6             1068 Packages.xz
+ d8a76e7badce8389906e99de28dc3a4da86d7122             2494 Packages
+ c8b2a1bef2629fb93a690ef6e80e433a06065957             1103 Packages.bz2
+ fc570d94044219f76634f496868f1b6f3055cfe4              997 Packages.gz
+ 1759d1125895ebd6810959a87bfd2b6db36706c0             1060 Packages.xz
 SHA256:
- 11a2be143a019f165120aa0dfba9aa8c2253b56fe492863926cd1b0afaf7be40             2494 Packages
- 24cc056f26a35875a676a94dcbc27adb6b72699b48e22746eb5c8f903d0dd901             1090 Packages.bz2
- 71470a6b604595fafa1901097d5e21e25d0acaa16eeaf969a8a9d9803c45d9be              998 Packages.gz
- e6bf0fa13de0a99ae2d1a604fa8d013dbf0b6a75dd7c03c92067c9f87f48055e             1068 Packages.xz
+ 93d8c1f9c9d3d7345140556f6b71851fd8fe092a72a9f32f2100a1565d67edde             2494 Packages
+ c7d201b0471ee082439d1d28eef81e661b78369299d21e4e8753a836210c7000             1103 Packages.bz2
+ a8e5b3d037b963c3ae8aa415e7981c401ffdd9b3efca99c04c5d09bccee63832              997 Packages.gz
+ 79c5732ae6ff059429d6b8f826728b4140be0e66b58a8bc21928efd301407ebf             1060 Packages.xz
