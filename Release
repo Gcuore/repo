@@ -5,19 +5,19 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
-Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.1 broken (Solarium unchanged).
+Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.0.
 MD5Sum:
- b8e3b59d2b3a24d0af16935d2abb31c5             1723 Packages
- f83d0c64baba045cdd383ff3d7d39660              902 Packages.bz2
- 5c1a7c2f91886c5e90bda776ea572133              795 Packages.gz
- 7120e7678633fac2702ae9d5f7c2b50d              872 Packages.xz
+ b82f43d86c9c534ba6a6891b853101cb             1682 Packages
+ d8f4e2b0937bd453e671b5f919f87688              865 Packages.bz2
+ 5dd3ef2f71f8b62eddfed83fa190e16c              767 Packages.gz
+ 98dcda45287bfe36ffbc367637dc05ac              848 Packages.xz
 SHA1:
- 2ca59e68c798e9c8bba0751f8161d5f6333c63ae             1723 Packages
- 7a18b43f022ae2bfcbf78f1b58facf730994f2f1              902 Packages.bz2
- 00ca19d23b3089a6b27e483f2a01fc8917a98cb8              795 Packages.gz
- 596b1224080d9881ca47ff3b92a2e8d3072cc7e7              872 Packages.xz
+ 59ba3770afde884dda0d1a3baf102937e1351b88             1682 Packages
+ 0e8fbba40072e0aae9235d7943e3246a313d56ca              865 Packages.bz2
+ cdca432aff7d8e05ea3a2856f356d0ff19dd238e              767 Packages.gz
+ f3e9a28ce12a9b5cad9d015fef574d5489669fdd              848 Packages.xz
 SHA256:
- d7a86720ade8138da28baa427dbccce3435b274c16ae9bbfb79af8acaabe230c             1723 Packages
- 1df3e396546dd9745f56316f5d28043b69491b6f091dfd3f9122de7f6384f638              902 Packages.bz2
- 6dd927e508439f37fbba8b7aab6b5a37269e09d8d300ea579b01bb144fcdde5e              795 Packages.gz
- 6bb052fc94af3419c13a22a77c04d714df36e89491ac6e2ea70f3bf4aa43780c              872 Packages.xz
+ 030df148d7c1afbd111a42124e1de68376a4192b7cb6def1b02d40256f191900             1682 Packages
+ df34932e5868d0d059f28d44ad3c2fce609484386a6e688a60b51abd222dd4fc              865 Packages.bz2
+ e5af27286af6a5cdedb6e6490fffca489d0e6ea1bea564898034af84eb6e964e              767 Packages.gz
+ 01105223e4fa4ad93096da2f5050148b73c196324185502d22e8ffd38d83ded7              848 Packages.xz
