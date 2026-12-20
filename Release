@@ -3,22 +3,22 @@ Label: gcuore Repo
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Sun, 20 Dec 2026 12:18:15 +0000
+Date: Sun, 20 Dec 2026 12:42:19 +0000
 Architectures: iphoneos-arm64
 Components: main
-Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.0.1. Side Button 1.0.0.
+Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.0.1. Side Button 1.0.1.
 MD5Sum:
- f15d2c9ee491e469dc323334e3a7c91a             2518 Packages
- af059b57da036b7366c97087a8d46deb             1113 Packages.bz2
- 8eee62ed3914c8345aa64cafabf5df41             1015 Packages.gz
- b28136486dddd42d9f7aac9337512cd6             1076 Packages.xz
+ bc376dfbdb2c3d2baf53ed3e112649d4             2519 Packages
+ d568181ec8df3c09daacfe27ac866211             1119 Packages.bz2
+ a59338e7c4d8094a8c86ea4be4ab8cc4             1012 Packages.gz
+ 5c0534db97e5f9412cea3dbe3ae97b0d             1080 Packages.xz
 SHA1:
- af33a6b8f3d4d49dba08c7ad51727acb78d2da21             2518 Packages
- 32dd6b1eb0d3a314757f33381808b5006e0481d0             1113 Packages.bz2
- 571dff9df7adec0e150c44015e0519b8eb37234f             1015 Packages.gz
- c8f26e9cd5f543da41f1a59328256e99d40791c4             1076 Packages.xz
+ b381015cb469093d3ef22e3ee46a71675650d6a5             2519 Packages
+ cc0280a2e55c33f2f4822a5c75cf35d32c51f5a2             1119 Packages.bz2
+ c3791d06ecca88b18b08b050b16bb61e9d195a9a             1012 Packages.gz
+ 6ed01632f6fa5ca1d61ad77b3c29257655cfe13e             1080 Packages.xz
 SHA256:
- 96bf9a6348c4af96ec6669031d6b93fb048682ae13a33610c11b2db5bdbe1c09             2518 Packages
- 00b0f7a79f8a6a7de15c869279fe129bbbb383302c79fc61dff6ba73c155b8c0             1113 Packages.bz2
- 60ecb5b980ffcf3abb6fb88a00e3dfb21b15445bda0d548e6634474ac5ab9e35             1015 Packages.gz
- ff9b2a757757458201cff7648af15784e6d8dde8d4c0c5bb17cfeda9015d64de             1076 Packages.xz
+ 600d710315ef252f30a12da524a0eff419763106bc34164f98df743a065eebc0             2519 Packages
+ 6a1df20ac7ce0d44786c2499e0b3541bd312206ae6792ec066912c6dcd05c3e3             1119 Packages.bz2
+ 80808ba5a7946418057c7f9613f5537d1727429480794082a0a1ed358ce3dd89             1012 Packages.gz
+ 8f96413d4aaace9ccdef2a871073a2db01c6a75609be0811c235d7bf7160cba4             1080 Packages.xz
