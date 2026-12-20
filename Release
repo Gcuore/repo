@@ -1,0 +1,23 @@
+Origin: gcuore
+Label: gcuore Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: gcuore main tweak repo. NoSolarium Flags 1.0 works, 1.1 broken (Solarium unchanged). Liquid Menus pending - GitLab gcuore/liquid-menus not publicly accessible/indexed at build time, no package included yet.
+MD5Sum:
+ 2262564e06b90d694a26f26f16546901             1206 Packages
+ e6f3a50fbd6451984c61bc5fffc293f7              648 Packages.bz2
+ 4c4e312cbefda8888f7e1ffe62949265              538 Packages.gz
+ 3ea2f2fdc5eb05b7515770eb0d1d79a1              612 Packages.xz
+SHA1:
+ 18b286d8390a447bd778a7bed7fcef7fb9c4e6da             1206 Packages
+ 80866e8bd90625868c7221c5c99091d96d95372b              648 Packages.bz2
+ d7e87432181cc9d84fb0d51b98c080f18db296cd              538 Packages.gz
+ fb461d2e3d845339aaba91218b3551d4b3ac41eb              612 Packages.xz
+SHA256:
+ e05d8b8831fe7bb883338e806f35d91f43207b18e8d6f9b6cab5b227a727a5fe             1206 Packages
+ 5a7fb389b1a28ef75ea708f828df2b9cb50dfa43377e599188571b844814f65b              648 Packages.bz2
+ 437f5b924e0e3154e83f466357bb58881c32be9b242e2a5d4429fe3121fbe126              538 Packages.gz
+ 789434e07212dd33bf0b468c612bc0aa7f61cb64d24f76271cfe23e191261ac0              612 Packages.xz
