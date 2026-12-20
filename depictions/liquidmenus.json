@@ -1,0 +1,57 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://gcuore.github.io/repo/icons/liquidmenus-header.png",
+  "tintColor": "#1E7BFF",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Liquid Menus"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.2.0-beta"
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://gcuore.github.io/repo/icons/liquidmenus.png",
+          "width": 96,
+          "height": 96,
+          "cornerRadius": 22
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Adds iOS 26 UI without Liquid Glass.\n\nRootless. Depends: mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.11)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Maintainer",
+          "text": "gcuore"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.2.0-beta"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Support",
+          "action": "https://gitlab.com/Gcuore/liquid-menus",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Repo",
+          "action": "https://gcuore.github.io/repo/",
+          "openExternal": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}
