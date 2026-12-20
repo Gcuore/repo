@@ -1,0 +1,21 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://gcuore.github.io/repo/CydiaIcon.png",
+  "tintColor": "#8ED400",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "views": [
+        {"class": "DepictionHeaderView", "title": "NoSolarium Flags"},
+        {"class": "DepictionSubheaderView", "title": "1.1 — BROKEN: Solarium unchanged"},
+        {"class": "DepictionMarkdownView", "markdown": "Disables Liquid Glass (Solarium) via FeatureFlags Global.plist, based on miron302/pwnrd. Intended to restore iOS 18-style UI on iDroid / jailbroken iOS.\n\nInstalls /var/preferences/FeatureFlags/Global.plist (previous file backed up as .bak); uninstall restores the backup or removes the plist. Full reboot required after install/uninstall, not just respring."},
+        {"class": "DepictionSeparatorView"},
+        {"class": "DepictionTableTextView", "title": "Maintainer", "text": "gcuore"},
+        {"class": "DepictionTableTextView", "title": "Version", "text": "1.1"},
+        {"class": "DepictionTableButtonView", "title": "Support / Issues", "action": "https://github.com/Gcuore/repo/issues", "openExternal": true},
+        {"class": "DepictionTableButtonView", "title": "Repo", "action": "https://gcuore.github.io/repo/", "openExternal": true}
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}
