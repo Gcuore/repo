@@ -3,7 +3,7 @@ Label: gcuore Repo
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Sun, 20 Dec 2026 13:46:50 +0000
+Date: Sun, 20 Dec 2026 13:52:18 +0000
 Architectures: iphoneos-arm64
 Components: main
 Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.0.1. Side Button 1.1.1.
