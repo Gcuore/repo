@@ -14,6 +14,12 @@
       "title": "NoSolarium Flags",
       "package": "com.gcuore.nosolarium-flags",
       "hideShadow": false
+    },
+    {
+      "url": "https://gcuore.github.io/repo/depictions/sidebutton.html",
+      "title": "Side Button",
+      "package": "com.gcuore.sidebutton",
+      "hideShadow": false
     }
   ]
 }
