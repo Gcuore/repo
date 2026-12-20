@@ -40,17 +40,17 @@ Homepage: https://gcuore.github.io/repo/
 
 Package: com.gcuore.sidebutton
 Name: Side Button
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64
-Filename: debs/com.gcuore.sidebutton_1.0.1_iphoneos-arm64.deb
-Size: 11598
-MD5sum: f06a3a34064765ff7b0895f8c6d500b2
-SHA1: 06be2fab093a46d6908cc77d25c6797a5808dbeb
-SHA256: dbffe7c5a13b4bb87f3df694e4dcd8e97b7a3ee99b2e987c19971ce77039a449
+Filename: debs/com.gcuore.sidebutton_1.0.2_iphoneos-arm64.deb
+Size: 11688
+MD5sum: c046e92371055e5951c31ccab1d45cce
+SHA1: f6f965a028290cd635d9fe4da5a24ad63712a266
+SHA256: b1bf7a0430e96f3ef011613ca51844568f3ef2e1db23cb9fb7a9e6f7d321f73f
 Section: Tweaks
 Maintainer: gcuore
 Author: gcuore
-Depends: mobilesubstrate (>= 0.9.5000) | ellekit
+Depends: mobilesubstrate
 Description: Always-visible draggable side/power button overlay for iDroid. Tap to lock/sleep, long-press for options.
 Icon: https://gcuore.github.io/repo/icons/sidebutton.png
 Depiction: https://gcuore.github.io/repo/depictions/sidebutton.html
