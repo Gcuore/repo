@@ -12,7 +12,7 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.1"
+          "title": "1.0"
         },
         {
           "class": "DepictionImageView",
@@ -23,7 +23,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "BROKEN: Solarium unchanged.\n\nDisables Liquid Glass via FeatureFlags Global.plist. Full reboot required."
+          "markdown": "Disables Liquid Glass via FeatureFlags Global.plist. Full reboot required."
         },
         {
           "class": "DepictionSeparatorView"
@@ -36,7 +36,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.1"
+          "text": "1.0"
         },
         {
           "class": "DepictionTableButtonView",
