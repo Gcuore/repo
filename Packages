@@ -11,7 +11,7 @@ Section: Tweaks
 Name: NoSolarium Flags
 Maintainer: gcuore
 Description: [BROKEN - Solarium unchanged] Disables Liquid Glass (Solarium) via FeatureFlags Global.plist, based on miron302/pwnrd. Intended to restore iOS 18-style UI on iDroid/jailbroken iOS; full reboot required.
-Icon: https://gcuore.github.io/repo/CydiaIcon.png
+Icon: https://gcuore.github.io/repo/icons/nosolarium.png
 Depiction: https://gcuore.github.io/repo/depictions/nosolarium.html
 SileoDepiction: https://gcuore.github.io/repo/depictions/nosolarium.json
 Support: https://github.com/Gcuore/repo/issues
@@ -32,5 +32,8 @@ Size: 26958
 MD5sum: ba0fbf3082d1dcd9eef9ac2108e9f5c7
 SHA1: 567268c16c5a20f6e2538b580d912367e72d93be
 SHA256: cd95f635f6c6e6b25306eee470bd8d047f7aee13dcb2279e3e75ac62e306d625
-Icon: https://gcuore.github.io/repo/CydiaIcon.png
-Depiction: https://gcuore.github.io/repo/
+Icon: https://gcuore.github.io/repo/icons/liquidmenus.png
+Depiction: https://gcuore.github.io/repo/depictions/liquidmenus.html
+SileoDepiction: https://gcuore.github.io/repo/depictions/liquidmenus.json
+Support: https://gitlab.com/Gcuore/liquid-menus
+Homepage: https://gcuore.github.io/repo/
