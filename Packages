@@ -1,0 +1,31 @@
+Package: com.gcuore.nosolarium-flags
+Version: 1.0
+Author: gcuore
+Architecture: iphoneos-arm64
+Maintainer: gcuore
+Filename: debs/com.gcuore.nosolarium-flags_1.0_iphoneos-arm64.deb
+Size: 1326
+MD5sum: 164687cfc30910ea91eabd3d38ebaa31
+SHA1: 51b0f338c973108f3ecac6bacecbfb2da7a43f8b
+SHA256: 25866bb58d76723687d938143ab13ee5f202c39c8b31164a1f3b42fd1fcb03a2
+Section: Tweaks
+Description: Disables Liquid Glass (Solarium) via FeatureFlags Global.plist, based on miron302/pwnrd
+Name: NoSolarium Flags
+Icon: https://gcuore.github.io/repo/CydiaIcon.png
+Depiction: https://gcuore.github.io/repo/
+
+Package: com.gcuore.nosolarium-flags
+Version: 1.1
+Author: gcuore
+Architecture: iphoneos-arm64
+Maintainer: gcuore
+Filename: debs/com.gcuore.nosolarium-flags_1.1_iphoneos-arm64.deb
+Size: 1318
+MD5sum: 654a5ca23011923a9233cafc8bd7e15b
+SHA1: b62547c23f1d5b41575c0f53f827522744fdd4e9
+SHA256: 46c349f681d9ddd2b94e4e0b801054f80c99dd223fed2cfdced30a4a95a3e744
+Section: Tweaks
+Description: [BROKEN - Solarium unchanged, use 1.0] Disables Liquid Glass (Solarium) via FeatureFlags Global.plist, based on miron302/pwnrd
+Name: NoSolarium Flags
+Icon: https://gcuore.github.io/repo/CydiaIcon.png
+Depiction: https://gcuore.github.io/repo/
