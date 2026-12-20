@@ -38,22 +38,22 @@ SileoDepiction: https://gcuore.github.io/repo/depictions/liquidmenus.json
 Support: https://gitlab.com/Gcuore/liquid-menus
 Homepage: https://gcuore.github.io/repo/
 
-Package: com.gcuore.sidebutton
-Name: Side Button
-Version: 1.1.1
+Package: com.gcuore.respring
+Name: Respring
+Version: 1.0.0
 Architecture: iphoneos-arm64
-Filename: debs/com.gcuore.sidebutton_1.1.1_iphoneos-arm64.deb
-Size: 7416
-MD5sum: 4010edeae1a2deacfeaf42aaaed9c01f
-SHA1: c9c3f4b230557fcd90c6b70d3b422625a082126e
-SHA256: 660eb638dfef06037b96318d2012559af6a4346eacddf1c67712bc6a6599bda7
+Filename: debs/com.gcuore.respring_1.0.0_iphoneos-arm64.deb
+Size: 8174
+MD5sum: 2711c56b9a299b076ea7f1fda9573963
+SHA1: abe4e3d9ca1287a2476d604465bb29f8a623f3b4
+SHA256: 78a869d39fc3fb869d418103c8f94ba49b59f1b39e51057624418750f7f8d3f0
 Section: Tweaks
 Maintainer: gcuore
 Author: gcuore
 Depends: mobilesubstrate
-Description: Always-visible draggable side/power button overlay for iDroid. Tap to lock/sleep, long-press for options.
-Icon: https://gcuore.github.io/repo/icons/sidebutton.png
-Depiction: https://gcuore.github.io/repo/depictions/sidebutton.html
-SileoDepiction: https://gcuore.github.io/repo/depictions/sidebutton.json
+Description: Always-visible draggable respring button for iDroid/rootless. Tap to respring SpringBoard, long-press to hide 10s.
+Icon: https://gcuore.github.io/repo/icons/respring.png
+Depiction: https://gcuore.github.io/repo/depictions/respring.html
+SileoDepiction: https://gcuore.github.io/repo/depictions/respring.json
 Support: https://github.com/Gcuore/repo/issues
 Homepage: https://gcuore.github.io/repo/

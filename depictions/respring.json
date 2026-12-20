@@ -1,6 +1,6 @@
 {
   "minVersion": "0.1",
-  "headerImage": "https://gcuore.github.io/repo/icons/sidebutton-header.png",
+  "headerImage": "https://gcuore.github.io/repo/icons/respring-header.png",
   "tintColor": "#7AC400",
   "tabs": [
     {
@@ -8,22 +8,22 @@
       "views": [
         {
           "class": "DepictionHeaderView",
-          "title": "Side Button"
+          "title": "Respring"
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.1.0"
+          "title": "1.0.0"
         },
         {
           "class": "DepictionImageView",
-          "URL": "https://gcuore.github.io/repo/icons/sidebutton.png",
+          "URL": "https://gcuore.github.io/repo/icons/respring.png",
           "width": 96,
           "height": 96,
           "cornerRadius": 22
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Always-visible draggable side/power button for iDroid. Tap to lock/sleep, long-press for Lock, Screenshot, Power menu, Hide 10s. Drag to move, snaps to edge."
+          "markdown": "Always-visible draggable respring button for iDroid / rootless jailbreak."
         },
         {
           "class": "DepictionSeparatorView"
@@ -36,7 +36,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.1.0"
+          "text": "1.0.0"
         },
         {
           "class": "DepictionTableButtonView",
