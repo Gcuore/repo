@@ -3,22 +3,22 @@ Label: gcuore Repo
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Sun, 20 Dec 2026 12:42:19 +0000
+Date: Sun, 20 Dec 2026 12:56:45 +0000
 Architectures: iphoneos-arm64
 Components: main
-Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.0.1. Side Button 1.0.1.
+Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.0.1. Side Button 1.0.2.
 MD5Sum:
- bc376dfbdb2c3d2baf53ed3e112649d4             2519 Packages
- d568181ec8df3c09daacfe27ac866211             1119 Packages.bz2
- a59338e7c4d8094a8c86ea4be4ab8cc4             1012 Packages.gz
- 5c0534db97e5f9412cea3dbe3ae97b0d             1080 Packages.xz
+ d9973ad9017af11d828beed311029434             2495 Packages
+ dd8121b467260e626396feabe4e3165e             1093 Packages.bz2
+ d118e9b4139a5d1b69a9ade42d33070c             1006 Packages.gz
+ 670e999c540a34e670bd126016e299d8             1064 Packages.xz
 SHA1:
- b381015cb469093d3ef22e3ee46a71675650d6a5             2519 Packages
- cc0280a2e55c33f2f4822a5c75cf35d32c51f5a2             1119 Packages.bz2
- c3791d06ecca88b18b08b050b16bb61e9d195a9a             1012 Packages.gz
- 6ed01632f6fa5ca1d61ad77b3c29257655cfe13e             1080 Packages.xz
+ 64775113cf4b8641bccf144af1c6b721c619d9e5             2495 Packages
+ 913704607d501eb06f90b2d71bdd35cbf5f9ac65             1093 Packages.bz2
+ 8bf2d04379f4d089394febedd3045b6c22e8a87a             1006 Packages.gz
+ 21abc6e462b967f2f04b9039f6d3aa5339cc2abb             1064 Packages.xz
 SHA256:
- 600d710315ef252f30a12da524a0eff419763106bc34164f98df743a065eebc0             2519 Packages
- 6a1df20ac7ce0d44786c2499e0b3541bd312206ae6792ec066912c6dcd05c3e3             1119 Packages.bz2
- 80808ba5a7946418057c7f9613f5537d1727429480794082a0a1ed358ce3dd89             1012 Packages.gz
- 8f96413d4aaace9ccdef2a871073a2db01c6a75609be0811c235d7bf7160cba4             1080 Packages.xz
+ cc2a26056c451ccd35aa58c19ed6d51b07684af05988c4c8bbfaf5dc0b3db580             2495 Packages
+ 0e9d7645d125e10747358198d76cb8531ddd10e47689a5bd8de90c6236b05696             1093 Packages.bz2
+ f0cd09f76fe91b894512f112d2f6d5eaf27672667cc296d2b431a04ff1d9d8f1             1006 Packages.gz
+ 140a68e8e0dcbe7cbed24451adce4dfac05e8943f7b3ab16a60f684b16d64e9d             1064 Packages.xz
