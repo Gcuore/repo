@@ -1,12 +1,12 @@
 Package: com.gcuore.nosolarium-flags
-Version: 1.0
+Version: 1.0.1
 Author: gcuore
 Architecture: iphoneos-arm64
-Filename: debs/com.gcuore.nosolarium-flags_1.0_iphoneos-arm64.deb
-Size: 1326
-MD5sum: 164687cfc30910ea91eabd3d38ebaa31
-SHA1: 51b0f338c973108f3ecac6bacecbfb2da7a43f8b
-SHA256: 25866bb58d76723687d938143ab13ee5f202c39c8b31164a1f3b42fd1fcb03a2
+Filename: debs/com.gcuore.nosolarium-flags_1.0.1_iphoneos-arm64.deb
+Size: 1340
+MD5sum: 4587d58baf04930fc18fe1658b3fb811
+SHA1: 5accafd7ff48648200bc21bf936ff49f039e38cd
+SHA256: 18c347e3187b4161ada8d7a2dcb1046ccd751742de5907ea7cb788eb2f9f81ab
 Section: Tweaks
 Name: NoSolarium Flags
 Maintainer: gcuore
