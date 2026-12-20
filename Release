@@ -5,19 +5,19 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
-Description: gcuore main tweak repo. NoSolarium Flags 1.0 works, 1.1 broken (Solarium unchanged). Liquid Menus pending - GitLab gcuore/liquid-menus not publicly accessible/indexed at build time, no package included yet.
+Description: gcuore main tweak repo. NoSolarium Flags 1.0 works, 1.1 broken (Solarium unchanged). Liquid Menus 1.2.0-beta included.
 MD5Sum:
- 2262564e06b90d694a26f26f16546901             1206 Packages
- e6f3a50fbd6451984c61bc5fffc293f7              648 Packages.bz2
- 4c4e312cbefda8888f7e1ffe62949265              538 Packages.gz
- 3ea2f2fdc5eb05b7515770eb0d1d79a1              612 Packages.xz
+ 9d2d7a65413db7a762b0987dc13be4d1             1839 Packages
+ e31ecc29dff80a1c138f37b52f71fba6              913 Packages.bz2
+ f711ad980d33daafdced9372fa38adaf              776 Packages.gz
+ 9938e20094dc24f160c88175ba6271f3              852 Packages.xz
 SHA1:
- 18b286d8390a447bd778a7bed7fcef7fb9c4e6da             1206 Packages
- 80866e8bd90625868c7221c5c99091d96d95372b              648 Packages.bz2
- d7e87432181cc9d84fb0d51b98c080f18db296cd              538 Packages.gz
- fb461d2e3d845339aaba91218b3551d4b3ac41eb              612 Packages.xz
+ e211024822b4194e4f9b1e3e57292b607dffc590             1839 Packages
+ c20f16be6315ea24dd901ee7f82589dd78b65120              913 Packages.bz2
+ 80cfcec1798327a202413641c99280bbade3ec02              776 Packages.gz
+ d527ae4f3ced8905bde98c82301b2a1feccb7854              852 Packages.xz
 SHA256:
- e05d8b8831fe7bb883338e806f35d91f43207b18e8d6f9b6cab5b227a727a5fe             1206 Packages
- 5a7fb389b1a28ef75ea708f828df2b9cb50dfa43377e599188571b844814f65b              648 Packages.bz2
- 437f5b924e0e3154e83f466357bb58881c32be9b242e2a5d4429fe3121fbe126              538 Packages.gz
- 789434e07212dd33bf0b468c612bc0aa7f61cb64d24f76271cfe23e191261ac0              612 Packages.xz
+ be1be8a9ae4966df7754faa0096219eaa2032ed95c5d8829b2998029870872b1             1839 Packages
+ 351340cdea9b73d54d6642982d27a77ad33db790dedac3a7facbd551d9be26d7              913 Packages.bz2
+ 5377ff74ac0a392617133fbc4616cb645326705173db969d36dd87c258d68672              776 Packages.gz
+ 38b9e8b67654ab8d17a01457ab63baccdf0e06c54c25e0881d42a267ce76124c              852 Packages.xz

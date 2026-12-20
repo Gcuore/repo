@@ -29,3 +29,21 @@ Description: [BROKEN - Solarium unchanged, use 1.0] Disables Liquid Glass (Solar
 Name: NoSolarium Flags
 Icon: https://gcuore.github.io/repo/CydiaIcon.png
 Depiction: https://gcuore.github.io/repo/
+
+Package: com.gcuore.liquidmenus
+Name: Liquid Menus
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.11)
+Description: well this adds ios 26 ui without liquid glass
+Maintainer: gcuore
+Author: gcuore
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.2.0-beta
+Installed-Size: 408
+Filename: debs/com.gcuore.liquidmenus_1.2.0-beta_iphoneos-arm64.deb
+Size: 26958
+MD5sum: ba0fbf3082d1dcd9eef9ac2108e9f5c7
+SHA1: 567268c16c5a20f6e2538b580d912367e72d93be
+SHA256: cd95f635f6c6e6b25306eee470bd8d047f7aee13dcb2279e3e75ac62e306d625
+Icon: https://gcuore.github.io/repo/CydiaIcon.png
+Depiction: https://gcuore.github.io/repo/
