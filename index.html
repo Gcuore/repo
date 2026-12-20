@@ -1,12 +1,33 @@
-<!doctype html><html><head><meta charset="utf-8"><title>gcuore Repo</title>
-<link rel="icon" href="CydiaIcon.png"></head>
-<body style="font-family:system-ui;text-align:center;padding:40px">
-<img src="CydiaIcon.png" width="160" alt="tennis ball">
-<h1>gcuore Repo 🎾</h1>
-<p>Main tweak repo by gcuore.</p>
-<p><a href="sileo://source/https://gcuore.github.io/repo/">Add to Sileo</a></p>
-<p>Repo URL: https://gcuore.github.io/repo/</p>
-<h2>Tweaks</h2>
-<p><a href="depictions/nosolarium.html">NoSolarium Flags</a> 1.1 broken (Solarium unchanged). Support: <a href="https://github.com/Gcuore/repo/issues">GitHub issues</a></p>
-<p>Liquid Menus 1.2.0-beta — adds iOS 26 UI without Liquid Glass.</p>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gcuore Repo</title><link rel="icon" href="CydiaIcon.png"><style>
+:root{--bg:#f4f6f8;--card:#fff;--text:#14181d;--muted:#68707a;--accent:#7ac400;--border:#e2e7ec}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1114;--card:#1a1f24;--text:#f2f5f7;--muted:#9aa5af;--border:#2b333b}}
+body[data-theme=dark]{--bg:#0e1114;--card:#1a1f24;--text:#f2f5f7;--muted:#9aa5af;--border:#2b333b}
+body[data-theme=light]{--bg:#f4f6f8;--card:#fff;--text:#14181d;--muted:#68707a;--border:#e2e7ec}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text)}
+main{max-width:820px;margin:0 auto;padding:36px 18px 60px}header{text-align:center}
+header img{width:128px;height:128px;border-radius:28px}h1{margin:12px 0 4px}.muted,.ver{color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:#102000;font-weight:700;padding:13px 24px;border-radius:14px;text-decoration:none;margin:14px 4px}
+.btn.secondary{background:var(--card);color:var(--text);border:1px solid var(--border)}
+input{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:16px;margin:18px 0}
+.card{display:flex;gap:18px;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:18px;margin:14px 0;align-items:flex-start}
+.card img{width:84px;height:84px;border-radius:20px;flex:none}.card h2{margin:2px 0}.card p{margin:6px 0}
+.badge{font-size:12px;padding:3px 9px;border-radius:99px;vertical-align:middle;background:#2b7fff;color:#fff}.badge.broken{background:#e5484d}
+.links a{color:var(--accent);font-weight:600;text-decoration:none}footer{text-align:center;color:var(--muted);margin-top:30px}
+</style></head><body><main>
+<header><img src="CydiaIcon.png" alt="gcuore tennis ball icon"><h1>gcuore Repo</h1>
+<p class="muted">Main tweak repo by gcuore</p>
+<a class="btn" href="sileo://source/https://gcuore.github.io/repo/">Add to Sileo</a>
+<button class="btn secondary" onclick="document.body.dataset.theme=document.body.dataset.theme=='dark'?'light':'dark'">Theme</button>
+<p class="muted">https://gcuore.github.io/repo/</p></header>
+<input id="q" type="search" placeholder="Search tweaks…" oninput="filter()">
+<section id="list"><article class="card" data-search="liquid menus com.gcuore.liquidmenus adds ios 26 ui without liquid glass.">
+<img src="icons/liquidmenus.png" alt="Liquid Menus icon"><div><h2>Liquid Menus <span class="badge beta">beta</span></h2>
+<p class="ver">v1.2.0-beta · com.gcuore.liquidmenus</p><p>Adds iOS 26 UI without Liquid Glass.</p>
+<p class="links"><a href="depictions/liquidmenus.html">Details</a> · <a href="https://gitlab.com/Gcuore/liquid-menus">Support</a> · <a href="sileo://source/https://gcuore.github.io/repo/">Get in Sileo</a></p></div></article><article class="card" data-search="nosolarium flags com.gcuore.nosolarium-flags [broken - solarium unchanged] disables liquid glass (solarium) via featureflags global.plist. full reboot required.">
+<img src="icons/nosolarium.png" alt="NoSolarium Flags icon"><div><h2>NoSolarium Flags <span class="badge broken">broken</span></h2>
+<p class="ver">v1.1 · com.gcuore.nosolarium-flags</p><p>[BROKEN - Solarium unchanged] Disables Liquid Glass (Solarium) via FeatureFlags Global.plist. Full reboot required.</p>
+<p class="links"><a href="depictions/nosolarium.html">Details</a> · <a href="https://github.com/Gcuore/repo/issues">Support</a> · <a href="sileo://source/https://gcuore.github.io/repo/">Get in Sileo</a></p></div></article></section><p id="none" class="muted" hidden>No tweaks found.</p>
+<footer>Support: <a href="https://github.com/Gcuore/repo/issues">GitHub issues</a></footer></main>
+<script>function filter(){let q=document.getElementById('q').value.toLowerCase(),n=0;document.querySelectorAll('.card').forEach(c=>{let s=c.dataset.search.includes(q);c.style.display=s?'flex':'none';if(s)n++});document.getElementById('none').hidden=n>0}</script>
 </body></html>
