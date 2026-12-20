@@ -6,4 +6,4 @@ Main Sileo/APT tweak repo by gcuore. Add in Sileo: `https://gcuore.github.io/rep
 
 ## Tweaks
 - ![Liquid Menus](icons/liquidmenus.png) **Liquid Menus** (`com.gcuore.liquidmenus`) 1.2.0-beta — iOS 26 UI without Liquid Glass. [Depiction](https://gcuore.github.io/repo/depictions/liquidmenus.html) · Source: https://gitlab.com/Gcuore/liquid-menus
-- ![NoSolarium](icons/nosolarium.png) **NoSolarium Flags** (`com.gcuore.nosolarium-flags`) 1.1 — BROKEN, Solarium unchanged. [Depiction](https://gcuore.github.io/repo/depictions/nosolarium.html) · Support: https://github.com/Gcuore/repo/issues
+- ![NoSolarium](icons/nosolarium.png) **NoSolarium Flags** (`com.gcuore.nosolarium-flags`) 1.0. [Depiction](https://gcuore.github.io/repo/depictions/nosolarium.html) · Support: https://github.com/Gcuore/repo/issues
