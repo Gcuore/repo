@@ -1,1 +1,19 @@
-{"class":"FeaturedBannersView","itemSize":"{263, 148}","itemCornerRadius":10,"banners":[{"url":"https://gcuore.github.io/repo/CydiaIcon.png","title":"gcuore Repo","package":"com.gcuore.nosolarium-flags","hideShadow":false}]}
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{296, 148}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://gcuore.github.io/repo/depictions/liquidmenus.html",
+      "title": "Liquid Menus",
+      "package": "com.gcuore.liquidmenus",
+      "hideShadow": false
+    },
+    {
+      "url": "https://gcuore.github.io/repo/depictions/nosolarium.html",
+      "title": "NoSolarium Flags",
+      "package": "com.gcuore.nosolarium-flags",
+      "hideShadow": false
+    }
+  ]
+}
