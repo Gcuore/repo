@@ -40,13 +40,13 @@ Homepage: https://gcuore.github.io/repo/
 
 Package: com.gcuore.sidebutton
 Name: Side Button
-Version: 1.0.3
+Version: 1.1.0
 Architecture: iphoneos-arm64
-Filename: debs/com.gcuore.sidebutton_1.0.3_iphoneos-arm64.deb
-Size: 11802
-MD5sum: c4acaa152c06b9a64862dd5bd93a6b37
-SHA1: 8abcfa77c7e73a3eb2d29552eb64fe43b6a59207
-SHA256: a3dbaeecac2ce90bbca4bffdce42219e0a2c960b3e19072e2582a5da16437b81
+Filename: debs/com.gcuore.sidebutton_1.1.0_iphoneos-arm64.deb
+Size: 7622
+MD5sum: 9f551280849dd57966954816ee243466
+SHA1: b495942251ea1ea0db876d83dc3a7813e5f0c755
+SHA256: bfb3a2c426555202b7158e1cecea9796b1c7f117f90ac91ac438dcda380374e0
 Section: Tweaks
 Maintainer: gcuore
 Author: gcuore
