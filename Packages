@@ -60,17 +60,17 @@ Homepage: https://gcuore.github.io/repo/
 
 Package: com.gcuore.cornerpocket
 Name: CornerPocket
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
-Filename: debs/com.gcuore.cornerpocket_1.0.0_iphoneos-arm64.deb
-Size: 1736
-MD5sum: 6f283de5539b6ef7238cc508448f3d77
-SHA1: 17b9ab4fd0677665ffef3d198f60e9298f8108e0
-SHA256: e9bc48a3cbcaccd6dfdbaffe8d008969a343302c5f8656e455d29fbec09f955b
+Filename: debs/com.gcuore.cornerpocket_1.0.1_iphoneos-arm64.deb
+Size: 1430
+MD5sum: 014c87c47962b8c576b1402dc467b80a
+SHA1: bdc43f44a4cc32b03fbd8c2203a3cdb01294be6d
+SHA256: 1602db89090e7fd0ed399ae188e9bed3cf7f83da5f80a993a9161f2b01a59be5
 Section: Tweaks
 Maintainer: gcuore
 Author: gcuore
-Description: Enables SpringBoard CornerPocket FeatureFlag (Enabled=true) in Global.plist, merging with existing flags. Full reboot required.
+Description: CornerPocket + NoSolarium UI18 flags via FeatureFlags Global.plist (same method as NoSolarium). Requires new Spotlight UI (Siri AI enabled). Full reboot required.
 Icon: https://gcuore.github.io/repo/icons/cornerpocket.png
 Depiction: https://gcuore.github.io/repo/depictions/cornerpocket.html
 SileoDepiction: https://gcuore.github.io/repo/depictions/cornerpocket.json
