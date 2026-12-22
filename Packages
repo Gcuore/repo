@@ -60,17 +60,17 @@ Homepage: https://gcuore.github.io/repo/
 
 Package: com.gcuore.cornerpocket
 Name: CornerPocket
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64
-Filename: debs/com.gcuore.cornerpocket_1.0.1_iphoneos-arm64.deb
-Size: 1430
-MD5sum: 014c87c47962b8c576b1402dc467b80a
-SHA1: bdc43f44a4cc32b03fbd8c2203a3cdb01294be6d
-SHA256: 1602db89090e7fd0ed399ae188e9bed3cf7f83da5f80a993a9161f2b01a59be5
+Filename: debs/com.gcuore.cornerpocket_1.0.2_iphoneos-arm64.deb
+Size: 1514
+MD5sum: ff8df167f767a2d21c1423c5026cdff2
+SHA1: 164192b2881ef94774c5f33d23d9946f08f49f13
+SHA256: 51621be325392a7ef325fde087de17504a9455d18b7404ca771b1fae5c984b8c
 Section: Tweaks
 Maintainer: gcuore
 Author: gcuore
-Description: CornerPocket + NoSolarium UI18 flags via FeatureFlags Global.plist (same method as NoSolarium). Requires new Spotlight UI (Siri AI enabled). Full reboot required.
+Description: Forces SpringBoard CornerPocket + Siri AI (Linwood) Spotlight UI flags: Siri/linwood_override, GenerativeModels/EnhancedSiriWaitlist off, SiriSetup/linwood_voices. Global.plist + Domain plists, no Solarium-off flags (morph needs Liquid Glass). Full reboot required. Experimental: Siri AI server entitlement/EU gate may still block it.
 Icon: https://gcuore.github.io/repo/icons/cornerpocket.png
 Depiction: https://gcuore.github.io/repo/depictions/cornerpocket.html
 SileoDepiction: https://gcuore.github.io/repo/depictions/cornerpocket.json

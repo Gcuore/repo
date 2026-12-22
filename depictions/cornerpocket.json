@@ -12,7 +12,7 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.1"
+          "title": "1.0.2"
         },
         {
           "class": "DepictionImageView",
@@ -23,7 +23,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Enables SpringBoard CornerPocket FeatureFlag (Enabled=true) in Global.plist, merging with existing flags. Full reboot required. Uninstall removes only this flag."
+          "markdown": "Forces SpringBoard/CornerPocket + Siri AI (Linwood) Spotlight UI flags (linwood_override, EnhancedSiriWaitlist off, linwood_voices) in Global.plist + Domain plists. No Solarium-off flags. Full reboot required. Experimental: Siri AI server/EU gate may still block it."
         },
         {
           "class": "DepictionSeparatorView"
@@ -36,7 +36,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.1"
+          "text": "1.0.2"
         },
         {
           "class": "DepictionTableButtonView",
