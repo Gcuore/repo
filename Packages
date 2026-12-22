@@ -57,3 +57,22 @@ Depiction: https://gcuore.github.io/repo/depictions/respring.html
 SileoDepiction: https://gcuore.github.io/repo/depictions/respring.json
 Support: https://github.com/Gcuore/repo/issues
 Homepage: https://gcuore.github.io/repo/
+
+Package: com.gcuore.cornerpocket
+Name: CornerPocket
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Filename: debs/com.gcuore.cornerpocket_1.0.0_iphoneos-arm64.deb
+Size: 1736
+MD5sum: 6f283de5539b6ef7238cc508448f3d77
+SHA1: 17b9ab4fd0677665ffef3d198f60e9298f8108e0
+SHA256: e9bc48a3cbcaccd6dfdbaffe8d008969a343302c5f8656e455d29fbec09f955b
+Section: Tweaks
+Maintainer: gcuore
+Author: gcuore
+Description: Enables SpringBoard CornerPocket FeatureFlag (Enabled=true) in Global.plist, merging with existing flags. Full reboot required.
+Icon: https://gcuore.github.io/repo/icons/cornerpocket.png
+Depiction: https://gcuore.github.io/repo/depictions/cornerpocket.html
+SileoDepiction: https://gcuore.github.io/repo/depictions/cornerpocket.json
+Support: https://github.com/Gcuore/repo/issues
+Homepage: https://gcuore.github.io/repo/

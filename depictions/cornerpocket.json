@@ -1,0 +1,56 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://gcuore.github.io/repo/icons/cornerpocket-header.png",
+  "tintColor": "#7AC400",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "CornerPocket"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0"
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://gcuore.github.io/repo/icons/cornerpocket.png",
+          "width": 96,
+          "height": 96,
+          "cornerRadius": 22
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Enables SpringBoard CornerPocket FeatureFlag (Enabled=true) in Global.plist, merging with existing flags. Full reboot required. Uninstall removes only this flag."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Maintainer",
+          "text": "gcuore"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Support",
+          "action": "https://github.com/Gcuore/repo/issues",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Repo",
+          "action": "https://gcuore.github.io/repo/",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}

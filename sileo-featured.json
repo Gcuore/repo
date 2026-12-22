@@ -20,6 +20,12 @@
       "title": "Respring",
       "package": "com.gcuore.respring",
       "hideShadow": false
+    },
+    {
+      "url": "https://gcuore.github.io/repo/depictions/cornerpocket.html",
+      "title": "CornerPocket",
+      "package": "com.gcuore.cornerpocket",
+      "hideShadow": false
     }
   ]
 }
