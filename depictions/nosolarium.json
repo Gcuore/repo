@@ -12,7 +12,7 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.1"
+          "title": "1.2.0"
         },
         {
           "class": "DepictionImageView",
@@ -36,7 +36,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.1"
+          "text": "1.2.0"
         },
         {
           "class": "DepictionTableButtonView",
