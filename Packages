@@ -1,16 +1,16 @@
 Package: com.gcuore.nosolarium-flags
-Version: 1.2.0
+Version: 1.2.1
 Author: gcuore
 Architecture: iphoneos-arm64
-Filename: debs/com.gcuore.nosolarium-flags_1.2.0_iphoneos-arm64.deb
-Size: 1616
-MD5sum: afccff7c00213bfd858daa91bd292749
-SHA1: ccb7873bd963cdf28a0c22e9a1ebcbfff246b061
-SHA256: 060fae9e0b1deb0d4595dd6e3cf98c9c9bd2098908da3f67ae6d331c075bc36e
+Filename: debs/com.gcuore.nosolarium-flags_1.2.1_iphoneos-arm64.deb
+Size: 1434
+MD5sum: d417711469a3866df17bae7ce08f80cb
+SHA1: 3e5e6ead7746b6316beae845a7e521b3b8054f76
+SHA256: c161569f0a121922b8a241406a60fa96d26a7ffeffc4ac50c6737e6b4789c045
 Section: Tweaks
 Name: NoSolarium Flags
 Maintainer: gcuore
-Description: Disables Liquid Glass (Solarium) via FeatureFlags Global.plist (iOS 18-style UI, based on miron302/pwnrd) and adds SpringBoard/CornerPocket Enabled=true override in FeatureFlags/Domain/SpringBoard.plist. Full reboot required, overrides are cached at boot. Uninstall the separate CornerPocket tweak first if installed.
+Description: Disables Liquid Glass (Solarium) via FeatureFlags Global.plist, based on miron302/pwnrd. Restores iOS 18-style UI on iDroid/jailbroken iOS; full reboot required. 1.2.1 removes the CornerPocket Domain override wrongly added in 1.2.0 (that now lives in the CornerPocket tweak).
 Icon: https://gcuore.github.io/repo/icons/nosolarium.png
 Depiction: https://gcuore.github.io/repo/depictions/nosolarium.html
 SileoDepiction: https://gcuore.github.io/repo/depictions/nosolarium.json
@@ -60,17 +60,17 @@ Homepage: https://gcuore.github.io/repo/
 
 Package: com.gcuore.cornerpocket
 Name: CornerPocket
-Version: 1.0.2
+Version: 1.0.3
 Architecture: iphoneos-arm64
-Filename: debs/com.gcuore.cornerpocket_1.0.2_iphoneos-arm64.deb
-Size: 1514
-MD5sum: ff8df167f767a2d21c1423c5026cdff2
-SHA1: 164192b2881ef94774c5f33d23d9946f08f49f13
-SHA256: 51621be325392a7ef325fde087de17504a9455d18b7404ca771b1fae5c984b8c
+Filename: debs/com.gcuore.cornerpocket_1.0.3_iphoneos-arm64.deb
+Size: 1074
+MD5sum: 35e4a38f8e914c9120b0375ef97e0d81
+SHA1: cc1d342963d6e8672a733b69c5f8157ed408e610
+SHA256: 022795f085a2e71a3469472a9ece8f4ea1daa6dce089a95dbdeae33cf1017604
 Section: Tweaks
 Maintainer: gcuore
 Author: gcuore
-Description: Forces SpringBoard CornerPocket + Siri AI (Linwood) Spotlight UI flags: Siri/linwood_override, GenerativeModels/EnhancedSiriWaitlist off, SiriSetup/linwood_voices. Global.plist + Domain plists, no Solarium-off flags (morph needs Liquid Glass). Full reboot required. Experimental: Siri AI server entitlement/EU gate may still block it.
+Description: Enables SpringBoard/CornerPocket via feature flag override in /private/var/preferences/FeatureFlags/Domain/SpringBoard.plist only. Does not overwrite Global.plist, no Siri flags. Full reboot required, overrides are cached at boot. Experimental: the morph may still need the new Spotlight/Siri AI UI.
 Icon: https://gcuore.github.io/repo/icons/cornerpocket.png
 Depiction: https://gcuore.github.io/repo/depictions/cornerpocket.html
 SileoDepiction: https://gcuore.github.io/repo/depictions/cornerpocket.json
