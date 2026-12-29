@@ -3,22 +3,22 @@ Label: gcuore Repo
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Wed, 23 Dec 2026 13:15:14 +0000
-Architectures: iphoneos-arm64
+Date: Tue, 29 Dec 2026 10:52:38 +0000
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.2.1. Respring 1.0.0. CornerPocket 1.0.3.
+Description: gcuore main tweak repo. Liquid Menus 1.2.0-beta. NoSolarium Flags 1.2.1 (rootless + RootHide). Respring 1.0.0. CornerPocket 1.0.3.
 MD5Sum:
- 7c2e7a5e1dd4abebeb4add711250c852             3592 Packages
- 5272584e4ad9a7f7d27838732a4fab5c             1464 Packages.bz2
- 32b99ce6a8df193ee2c9eb9b657ce461             1349 Packages.gz
- bdd515f46f68710ed7db9e82fda31185             1408 Packages.xz
+ 8f3f9e99536d885765f16f17418b33b5             4441 Packages
+ fa312361cd8e00b6067aaa15143a6ee2             1639 Packages.bz2
+ 11b280b8d3a8cb6e0284c49ba9aee6f3             1486 Packages.gz
+ 3d8bd165564f6400184155b5fa113a86             1528 Packages.xz
 SHA1:
- 613274a4837765acbbcff605c0b1be4b74a0bf60             3592 Packages
- 3b33ee43b00be42a9132c270cb70c94b5900519d             1464 Packages.bz2
- fe198937b671237c4aed26266d894601ec5beb49             1349 Packages.gz
- b0f07a70332a3870dde3299093d23e9eac6e7f11             1408 Packages.xz
+ 97eefa92b1febfc718114442806b16ee04942f19             4441 Packages
+ 27fff3f3e54e743fa0ac4e1a8403b6a83a9ec083             1639 Packages.bz2
+ b8e842c3170d6f38d09cb64e58edd4e02efbcb8f             1486 Packages.gz
+ 899538bbd16d26dd39cb1194ab6e49917ef26b4a             1528 Packages.xz
 SHA256:
- d0efe0276229c9b5a44059bafa0b9ce35815a39fd4f9a6ef9efa4d9f18b9472d             3592 Packages
- 8128e4fec5fb80ac40e7ee419d2365140b854e180b06675601fe0a475a4b3593             1464 Packages.bz2
- 71e86616261275bf5050c7b6c97d74c54d59064b962db2a1074b8676fd3312ca             1349 Packages.gz
- 00fbead0f45be1948d3f8791037088a1a8927e0f2275ed7a8ed45afe40ce16ab             1408 Packages.xz
+ c7e5a7f67e711504f2e8241e01340a594679f01b8015a940a6c6f9eb7500f9df             4441 Packages
+ 7c96ffcd067f7384ae21f898df878f355ceaa319da1507ea456cdb4182a6814a             1639 Packages.bz2
+ 2921990ea579f421d58b4a23bd755a4cdca2015c391c2e13e2f56f7f885d6cc3             1486 Packages.gz
+ 3fcb8a00728b24d081ad97da1a9d9d87fbb00425e520f5791342ad231a501299             1528 Packages.xz
