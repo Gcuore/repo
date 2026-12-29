@@ -76,3 +76,22 @@ Depiction: https://gcuore.github.io/repo/depictions/cornerpocket.html
 SileoDepiction: https://gcuore.github.io/repo/depictions/cornerpocket.json
 Support: https://github.com/Gcuore/repo/issues
 Homepage: https://gcuore.github.io/repo/
+
+Package: com.gcuore.nosolarium-flags
+Version: 1.2.1
+Author: gcuore
+Architecture: iphoneos-arm64e
+Filename: debs/com.gcuore.nosolarium-flags_1.2.1_iphoneos-arm64e.deb
+Size: 1490
+MD5sum: 3a22ed3be6bc75c0acead11f5d501636
+SHA1: f9ff34ac53131b81b7a67a2aa9acccd05236fe0a
+SHA256: 5a9d5d5fb0a533d900816194074920a699889e411be49a7e9d13f7569b3bb200
+Section: Tweaks
+Name: NoSolarium Flags
+Maintainer: gcuore
+Description: Disables Liquid Glass (Solarium) via FeatureFlags Global.plist, based on miron302/pwnrd. RootHide build. Restores iOS 18-style UI; full reboot required.
+Icon: https://gcuore.github.io/repo/icons/nosolarium.png
+Depiction: https://gcuore.github.io/repo/depictions/nosolarium.html
+SileoDepiction: https://gcuore.github.io/repo/depictions/nosolarium.json
+Support: https://github.com/Gcuore/repo/issues
+Homepage: https://gcuore.github.io/repo/
